@@ -6,10 +6,6 @@
     <a href="https://discord.gg/7g9SrEc5yT"><img alt="Discord" src="https://img.shields.io/badge/Join-Discord-7289DA?logo=discord&logoColor=white&color=4911ff"></a>
 </p>
 
-> ![lng_icon](https://fasplnlepuuumfjocrsu.supabase.co/storage/v1/object/public/web-assets//icons8-javascript-16.png) This page aims to document **Javascript/Typescript** protocols and usage (e.g. cloud, desktop, web, mobile).
->
-> Looking for [**Python instructions**](https://github.com/blueraai/agentic-web-protocol/blob/main/README.md)?
-
 ## Overview
 
 The `Agentic Web Protocol`, or `AWP`, *allows **AI agents** to reliably **understand and interact with the web***.

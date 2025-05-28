@@ -12,7 +12,7 @@ The `Agentic Web Protocol`, or `AWP`, *allows **AI agents** to reliably **unders
 
 It is composed of two protocols, for web pages and APIs, allowing them to be usable by AI agents.
 
-A standard [Universal Tool](https://github.com/blueraai/universal-intelligence) is also provided, for AI agents to be able to instantly leverage `AWP` compliant pages and APIs.
+A standard [Universal Tool](https://github.com/blueraai/universal-intelligence) is also provided, for AI agents to be able to instantly leverage `AWP` compliant pages and APIs —on *any platform* (cloud, desktop, web, mobile) ![lng_icon](https://fasplnlepuuumfjocrsu.supabase.co/storage/v1/object/public/web-assets//icons8-python-16.png) ![lng_icon](https://fasplnlepuuumfjocrsu.supabase.co/storage/v1/object/public/web-assets//icons8-javascript-16.png).
 
 > 🤖 Discoverable Websites and APIs, for AI Agents interactions. [Bluera Inc.](https://bluera.ai)
 
